@@ -43,9 +43,9 @@ export class PortfolioWindow extends BaseWindow {
         <div class="code-container">
           <div class="code-header">
             <span class="code-language">C#</span>
-            <button class="copy-button" onclick="copyCode()">Copy</button>
+            <button class="copy-button">Copy</button>
           </div>
-          <pre class="code-snippet"><code><span class="keyword">public</span> <span class="type">Contact</span> <span class="property">Info</span> { <span class="keyword">get</span>; } = <span class="keyword">new</span> <span class="type">Contact</span> {
+          <pre class="code-snippet"><code id="code-content"><span class="keyword">public</span> <span class="type">Contact</span> <span class="property">Info</span> { <span class="keyword">get</span>; } = <span class="keyword">new</span> <span class="type">Contact</span> {
     <span class="property">Email</span> = <span class="string">"hoffmanjayjordan@gmail.com"</span>
 };
 
