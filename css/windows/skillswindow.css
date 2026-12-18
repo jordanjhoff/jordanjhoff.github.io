@@ -64,8 +64,6 @@
 
 .skills-table th:last-child {
   border-right: none;
-  text-align: center;
-  width: 150px;
 }
 
 /* Table Rows */
@@ -87,6 +85,7 @@
 .skills-table td {
   padding: 6px 12px;
   font-size: 12px;
+  line-height: 1.6;
   color: #333;
   border-right: 1px solid #e0e0e0;
 }
@@ -95,12 +94,11 @@
   border-right: none;
 }
 
-/* Proficiency  */
-.proficiency {
-  text-align: center;
-  font-size: 24px;
-  letter-spacing: 1px;
-  color: #333;
+/* Category column */
+.skills-table td.skill-category {
+  width: 130px;
+  font-weight: bold;
+  vertical-align: top;
 }
 
 /* Scrollbar */

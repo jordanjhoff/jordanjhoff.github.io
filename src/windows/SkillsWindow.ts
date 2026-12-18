@@ -1,6 +1,6 @@
 import { BaseWindow } from '../components/BaseWindow.js';
 import { WindowConfig } from '../types/index';
-import { skills } from '../data/skills.js';
+import { skillGroups } from '../data/skills.js';
 
 export class SkillsWindow extends BaseWindow {
   constructor() {
@@ -24,12 +24,12 @@ export class SkillsWindow extends BaseWindow {
     const content = document.createElement('div');
     content.className = 'skills-content';
     
-    const rows = skills
+    const rows = skillGroups
       .map(
-        (skill) => `
+        (group) => `
             <tr>
-              <td>${skill.name}</td>
-              <td class="proficiency">${'*'.repeat(skill.proficiency)}</td>
+              <td class="skill-category">${group.category}</td>
+              <td>${group.skills.join(', ')}</td>
             </tr>`
       )
       .join('');
@@ -43,8 +43,8 @@ export class SkillsWindow extends BaseWindow {
         <table class="skills-table">
           <thead>
             <tr>
-              <th>Skill</th>
-              <th></th>
+              <th>Category</th>
+              <th>Skills</th>
             </tr>
           </thead>
           <tbody>${rows}

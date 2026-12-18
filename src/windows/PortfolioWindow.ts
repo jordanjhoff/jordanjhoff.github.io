@@ -31,7 +31,7 @@ export class PortfolioWindow extends BaseWindow {
         </div>
         <div class="info">
           <h1 class="profile-name">Jordy Hoffman</h1>
-          <p class="profile-title">Full Stack Developer</p>
+          <p class="profile-title">Product Security Engineer</p>
         </div>
       </div>
 

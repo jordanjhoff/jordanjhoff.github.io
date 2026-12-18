@@ -84,9 +84,9 @@ export interface BaseWindow extends Component {
   element: HTMLElement;
 }
 
-export interface Skill {
-  name: string;
-  proficiency: number;
+export interface SkillGroup {
+  category: string;
+  skills: string[];
 }
 
 export interface Project {

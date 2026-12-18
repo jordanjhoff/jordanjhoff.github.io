@@ -1,17 +1,20 @@
-import { Skill } from '../types/index';
+import { SkillGroup } from '../types/index';
 
-export const skills: Skill[] = [
-  { name: 'Java', proficiency: 3 },
-  { name: 'Python', proficiency: 3 },
-  { name: 'Django', proficiency: 2 },
-  { name: 'TypeScript / JavaScript', proficiency: 2 },
-  { name: 'React', proficiency: 2 },
-  { name: 'SQL', proficiency: 2 },
-  { name: 'Linux', proficiency: 2 },
-  { name: 'Docker / Containers', proficiency: 3 },
-  { name: 'Git / Version Control', proficiency: 3 },
-  { name: 'TCP / Socket Programming', proficiency: 2 },
-  { name: 'AWS / Cloud', proficiency: 1 },
-  { name: 'C / C++', proficiency: 2 },
-  { name: 'OpenGL', proficiency: 2 },
+export const skillGroups: SkillGroup[] = [
+  {
+    category: 'Security & Identity',
+    skills: ['Product / Application Security', 'AWS IAM / Least Privilege', 'OAuth 2.0', 'Private Key Authentication'],
+  },
+  {
+    category: 'Cloud & Infrastructure',
+    skills: ['AWS', 'AWS CloudTrail', 'Docker / Containers', 'Linux'],
+  },
+  {
+    category: 'Languages',
+    skills: ['Python', 'Java', 'TypeScript / JavaScript', 'C / C++', 'SQL'],
+  },
+  {
+    category: 'Frameworks & Tools',
+    skills: ['Django', 'React', 'Git', 'OpenGL', 'TCP / Socket Programming'],
+  },
 ];

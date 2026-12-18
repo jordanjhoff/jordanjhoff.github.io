@@ -1,4 +1,5 @@
 import { BaseWindow } from '../components/BaseWindow.js';
+import { skillGroups } from '../data/skills.js';
 export class SkillsWindow extends BaseWindow {
     constructor() {
         const config = {
@@ -18,6 +19,13 @@ export class SkillsWindow extends BaseWindow {
     createContent() {
         const content = document.createElement('div');
         content.className = 'skills-content';
+        const rows = skillGroups
+            .map((group) => `
+            <tr>
+              <td class="skill-category">${group.category}</td>
+              <td>${group.skills.join(', ')}</td>
+            </tr>`)
+            .join('');
         content.innerHTML = `
       <div class="skills-header">
         <h2>Technical Skills</h2>
@@ -27,63 +35,11 @@ export class SkillsWindow extends BaseWindow {
         <table class="skills-table">
           <thead>
             <tr>
-              <th>Skill</th>
-              <th></th>
+              <th>Category</th>
+              <th>Skills</th>
             </tr>
           </thead>
-          <tbody>
-            <tr>
-              <td>Java</td>
-              <td class="proficiency">***</td>
-            </tr>
-            <tr>
-              <td>Python</td>
-              <td class="proficiency">***</td>
-            </tr>
-            <tr>
-              <td>Django</td>
-              <td class="proficiency">**</td>
-            </tr>
-            <tr>
-              <td>TypeScript / JavaScript</td>
-              <td class="proficiency">**</td>
-            </tr>
-            <tr>
-              <td>React</td>
-              <td class="proficiency">**</td>
-            </tr>
-            <tr>
-              <td>SQL</td>
-              <td class="proficiency">**</td>
-            </tr>
-            <tr>
-              <td>Linux</td>
-              <td class="proficiency">**</td>
-            </tr>
-            <tr>
-              <td>Docker / Containers</td>
-              <td class="proficiency">***</td>
-            </tr>
-            <tr>
-              <td>Git / Version Control</td>
-              <td class="proficiency">***</td>
-            </tr>
-            <tr>
-              <td>TCP / Socket Programming</td>
-              <td class="proficiency">**</td>
-            </tr>
-            <tr>
-              <td>AWS / Cloud</td>
-              <td class="proficiency">*</td>
-            </tr>
-            <tr>
-              <td>C / C++</td>
-              <td class="proficiency">**</td>
-            </tr>
-            <tr>
-              <td>OpenGL</td>
-              <td class="proficiency">**</td>
-            </tr>
+          <tbody>${rows}
           </tbody>
         </table>
       </div>
